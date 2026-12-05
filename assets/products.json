@@ -1,0 +1,8 @@
+[
+  {"id": 1, "title": "Kablosuz Kulaklık", "description": "Gün boyu konfor için hafif tasarım, güçlü ses ve uzun pil ömrü.", "price": 2499.90, "category": "Elektronik", "icon": "headphones", "color": 4281179604},
+  {"id": 2, "title": "Akıllı Saat", "description": "Aktivite takibi, bildirimler ve günlük kullanım için şık bir yardımcı.", "price": 3199.00, "category": "Elektronik", "icon": "watch", "color": 4283605114},
+  {"id": 3, "title": "Kahve Makinesi", "description": "Kompakt gövdesiyle mutfağınızda kolayca lezzetli kahve hazırlayın.", "price": 4290.00, "category": "Ev & Yaşam", "icon": "coffee", "color": 4288716960},
+  {"id": 4, "title": "Sırt Çantası", "description": "Günlük eşyalarınız için geniş bölmeli, dayanıklı ve rahat çanta.", "price": 1499.50, "category": "Aksesuar", "icon": "backpack", "color": 4285706367},
+  {"id": 5, "title": "Bluetooth Hoparlör", "description": "Taşınabilir tasarım ve dolgun ses ile müziğinizi her yere götürün.", "price": 1899.00, "category": "Elektronik", "icon": "speaker", "color": 4287467263},
+  {"id": 6, "title": "Masa Lambası", "description": "Çalışma alanınız için sade çizgiler ve sıcak, ayarlanabilir ışık.", "price": 899.90, "category": "Ev & Yaşam", "icon": "lamp", "color": 4291676416}
+]

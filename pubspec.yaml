@@ -1,0 +1,16 @@
+name: mini_katalog
+description: Flutter ile hazırlanmış eğitim amaçlı mini ürün katalog uygulaması.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/products.json
