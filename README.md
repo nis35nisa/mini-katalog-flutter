@@ -2,8 +2,12 @@
 
 Flutter ve Dart ile hazırlanmış eğitim amaçlı mini ürün katalog uygulaması. Proje Android ve iOS platform klasörlerini içerir. Ürünler yerel JSON dosyasından yüklenir; arama, kategori filtresi, GridView ürün kartları, ürün detay sayfası, Navigator rotaları ve sepet simülasyonu bulunur. Gerçek ödeme veya sunucu bağlantısı yoktur. Ek Flutter paketi kullanılmamıştır.
 
+## SDK sürümleri
+- Flutter: **3.50.1 (stable)**
+- Dart: **3.14.0** (Flutter SDK ile birlikte gelir)
+
 ## Gereksinimler
-- Flutter SDK (Dart SDK Flutter ile birlikte gelir)
+- Flutter SDK 3.50.1
 - Visual Studio Code
 - Android Studio ve Android Emulator veya fiziksel Android cihaz
 
