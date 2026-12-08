@@ -12,11 +12,10 @@ Flutter ve Dart ile hazırlanmış eğitim amaçlı mini ürün katalog uygulama
 - Android Studio ve Android Emulator veya fiziksel Android cihaz
 
 ## Çalıştırma
-1. `mini_katalog_full` klasörünü Visual Studio Code ile aç.
-2. `Terminal > New Terminal` menüsünden terminal aç.
-3. `flutter pub get` komutunu çalıştır.
-4. Android Studio'dan bir emulator başlat veya USB hata ayıklaması açık Android telefonunu bağla.
-5. `flutter run` komutunu çalıştır. Birden fazla cihaz bağlıysa `flutter devices` ile listeden cihaz kimliğini görüp `flutter run -d CIHAZ_KIMLIGI` yaz.
+1. Proje klasörünü Visual Studio Code ile aç.
+2. `flutter pub get` komutunu çalıştır.
+3. Android Studio'dan bir emulator başlat veya USB hata ayıklaması açık Android telefonunu bağla.
+4. `flutter run` komutunu çalıştır. Birden fazla cihaz bağlıysa `flutter devices` ile cihaz kimliğini bulup `flutter run -d CIHAZ_KIMLIGI` yaz.
 
 ## iOS
 Projede iOS klasörü de bulunur. iOS simulator veya gerçek iPhone üzerinde derlemek için macOS ve Xcode gerekir. Windows'ta Android emulator ya da Android cihaz ile çalıştırabilirsin.
@@ -34,8 +33,5 @@ Projede iOS klasörü de bulunur. iOS simulator veya gerçek iPhone üzerinde de
 ## Ürünleri düzenleme
 `assets/products.json` dosyasındaki ürün kayıtlarını değiştir. Yeni alan eklediğinde `lib/models/product.dart` dosyasındaki `fromJson` ve `toJson` fonksiyonlarını da güncelle. Kartların renk ve ikonları mevcut `color` ve `icon` alanlarına göre gösterilir.
 
-## Teslim
-1. Flutter sürümünü `flutter --version` komutuyla öğren.
-2. Bu bilgiyi README'ye ekle.
-3. Uygulamayı Android emulator veya telefon üzerinde açıp ana ekran, detay ve sepet ekran görüntülerini al.
-4. Bu proje klasörünü GitHub'da public bir repository'ye yükle ve README'ye repository URL'ini ekle.
+## Depo
+[GitHub deposu](https://github.com/nis35nisa/mini-katalog-flutter)
